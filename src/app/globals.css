@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+.hero-glow {
+  background: radial-gradient(circle, rgba(255,107,85,0.15) 0%, rgba(13,17,23,0) 70%);
+}
+
+.hero-circle {
+  background: linear-gradient(135deg, #FF6B55 0%, #FF4535 100%);
+}
+
+.typing-cursor::after {
+  content: '|';
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
