@@ -13,7 +13,7 @@ export default function AboutSection() {
           <span className="h-px w-8 bg-primary"></span>
           <h2 className="text-primary text-sm font-bold uppercase tracking-wider">About Me</h2>
         </div>
-        <h3 className="text-3xl font-bold leading-tight text-slate-900 dark:text-white">Architecting Digital Solutions</h3>
+        <h3 className="text-3xl font-bold leading-tight text-slate-900 dark:text-white">Architecting Digital Solutions 100</h3>
         <p className="text-base lg:text-lg leading-relaxed text-slate-600 dark:text-text-secondary">
           I am a dedicated developer with a passion for creating efficient and visually appealing digital experiences. With expertise in both frontend and backend technologies, I turn complex problems into elegant solutions. My journey in tech has been driven by a curiosity to understand how things work and a desire to build tools that make life easier. When I&apos;m not coding, I&apos;m likely exploring new tech trends or contributing to open-source projects.
         </p>
